@@ -8,8 +8,8 @@ import { InstallAppButton } from './InstallAppButton';
 export function Logo({ light }: { light?: boolean }) {
   return (
     <Link to="/" className="flex items-center gap-2.5">
-      <span className="relative block h-10 w-10 overflow-hidden rounded-2xl shadow-lg">
-        <img src="/brand-photo.svg" alt="ARTISAN-GH" className="h-full w-full object-cover" />
+      <span className="relative block h-10 w-10">
+        <img src="/brand-photo.svg" alt="ARTISAN-GH" className="h-full w-full rounded-2xl object-cover shadow-lg" />
       </span>
       <span className="leading-none">
         <span className={`font-display text-[22px] font-black tracking-tight ${light ? 'text-white' : 'text-[#062a1f]'}`}>

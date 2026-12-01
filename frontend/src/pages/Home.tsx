@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Search, MapPin, ShieldCheck, Star, ChevronRight, BadgeCheck, PhoneCall, ArrowRight, Quote } from 'lucide-react';
 import { SectionHead, ArtisanCard, TradeIcon, KenteBar } from '../components/ui';
 import { useStore } from '../store';
+import { GhanaHolidayGreeting } from '../components/SeasonalGreetings';
 
 export default function Home() {
   const nav = useNavigate();
@@ -87,6 +88,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <GhanaHolidayGreeting />
 
       {/* SERVICES */}
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6">

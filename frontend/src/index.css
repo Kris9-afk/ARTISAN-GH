@@ -59,3 +59,27 @@ select:focus-visible {
 ::-webkit-scrollbar-thumb { background: #0b3d2e; border-radius: 8px; }
 @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(20,122,91,.5);} 70% { box-shadow: 0 0 0 14px rgba(20,122,91,0);} 100% { box-shadow: 0 0 0 0 rgba(20,122,91,0);} }
 .pulse-ring { animation: pulse-ring 2.2s infinite; }
+.seasonal-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  pointer-events: none;
+}
+.snowflake {
+  position: absolute;
+  top: -10%;
+  color: rgba(255,255,255,.9);
+  text-shadow: 0 1px 5px rgba(6,42,31,.45);
+  user-select: none;
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes snow-fall {
+  from { transform: translate3d(0, -10vh, 0) rotate(0deg); }
+  to { transform: translate3d(34px, 110vh, 0) rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .seasonal-snow { display: none; }
+}

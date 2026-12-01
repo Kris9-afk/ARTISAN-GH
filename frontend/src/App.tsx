@@ -9,7 +9,7 @@ import { HowItWorks, Join, Support } from './pages/Info';
 import Report from './pages/Report';
 import Admin from './pages/Admin';
 import PolicyPage from './pages/Policies';
-
+import { SeasonalSnow } from './components/SeasonalGreetings';
 export default function App() {
   return (
     <StoreProvider>
@@ -37,6 +37,7 @@ export default function App() {
           <EmergencyFab />
           <Toast />
           <CookieNotice />
+          <SeasonalSnow />
         </div>
       </BrowserRouter>
     </StoreProvider>
